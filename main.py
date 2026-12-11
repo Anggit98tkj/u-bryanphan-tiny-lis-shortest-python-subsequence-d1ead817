@@ -6,3 +6,4 @@ for _ in range(next(a)):
  for _ in range(next(a)):
   k=bisect_left(d,x:=next(a));d[k:k+1]=x,
  print(len(d),file=g)
+# LIS
